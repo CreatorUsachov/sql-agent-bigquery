@@ -15,6 +15,7 @@ Python, Google Colab, BigQuery, Gemini API (function calling)
 
 ## Safety and reliability
 - Read-only: only `SELECT` / `WITH` queries are allowed.
+- Blocks multiple statements and write commands; each query is limited to 1 GB.
 - Results limited to 50 rows.
 - Automatic retry and fallback to another model if the main one is busy.
 - API key is stored in Colab Secrets, not in the code.
